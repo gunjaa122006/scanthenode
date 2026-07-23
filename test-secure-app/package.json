@@ -1,0 +1,12 @@
+{
+  "name": "secure-math-utils",
+  "version": "1.0.0",
+  "description": "Simple mathematical utility library",
+  "main": "server.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": ["math", "utilities", "helpers"],
+  "author": "",
+  "license": "MIT"
+}

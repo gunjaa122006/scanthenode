@@ -1,0 +1,14 @@
+{
+  "name": "vulnerable-test-app",
+  "version": "1.0.0",
+  "description": "Sample vulnerable Node.js app for testing nodejsscan",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.0",
+    "mysql": "^2.18.1",
+    "cookie-parser": "^1.4.6"
+  }
+}
